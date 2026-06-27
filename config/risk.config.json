@@ -1,0 +1,26 @@
+{
+  "portfolio": {
+    "maxSingleBetExposure": 0.15,
+    "maxDailyExposure": 0.30,
+    "maxCorrelatedBets": 3,
+    "maxSameSportBets": 5
+  },
+  "kelly": {
+    "fraction": 0.25,
+    "absoluteMax": 0.15
+  },
+  "meo": {
+    "enforce": true,
+    "minimumOdds": 1.50,
+    "edgeBuffer": 0.05
+  },
+  "drawdown": {
+    "maxDrawdown": 0.20,
+    "pauseOnBreachPercent": 0.15
+  },
+  "volatility": {
+    "scalingEnabled": true,
+    "highVolatilityThreshold": 0.7,
+    "highVolatilityStakeReduction": 0.5
+  }
+}

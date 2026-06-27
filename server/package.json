@@ -1,0 +1,24 @@
+{
+  "name": "bis-server",
+  "version": "5.4.0",
+  "description": "BIS Backend Engine",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "worker:learning": "node src/workers/learningWorker.js",
+    "worker:odds": "node src/workers/oddsWorker.js",
+    "worker:result": "node src/workers/resultWorker.js",
+    "worker:recalibration": "node src/workers/recalibrationWorker.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2",
+    "sql.js": "^1.12.0",
+    "uuid": "^11.0.5",
+    "ws": "^8.16.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

@@ -1,0 +1,24 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Install dependencies
+COPY package.json ./
+COPY server/package.json ./server/
+COPY client/package.json ./client/
+
+RUN npm install
+RUN cd server && npm install
+RUN cd client && npm install
+
+# Copy source
+COPY . .
+
+# Build client
+RUN cd client && npm run build
+
+# Expose ports
+EXPOSE 4000 4001
+
+# Start server
+CMD ["node", "server/src/index.js"]

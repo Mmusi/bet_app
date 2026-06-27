@@ -1,0 +1,37 @@
+{
+  "server": {
+    "port": 4000,
+    "wsPort": 4001,
+    "host": "localhost"
+  },
+  "database": {
+    "path": "./data/bis.sqlite",
+    "walMode": true
+  },
+  "staking": {
+    "initialBankroll": 1000,
+    "kellyFraction": 0.25,
+    "maxExposure": 0.15,
+    "maxDailyExposure": 0.30
+  },
+  "signals": {
+    "minConfidence": 55,
+    "minMEO": 1.50,
+    "enforceMEO": true
+  },
+  "sports": {
+    "football": true,
+    "darts": true,
+    "basketball": true
+  },
+  "learning": {
+    "enabled": true,
+    "brierDecay": true,
+    "learningRate": 0.15,
+    "recalibrationIntervalHours": 24
+  },
+  "logging": {
+    "level": "info",
+    "toFile": true
+  }
+}

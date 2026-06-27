@@ -1,0 +1,28 @@
+version: '3.8'
+
+services:
+  bis-server:
+    build:
+      context: ..
+      dockerfile: deploy/dockerfile
+    ports:
+      - "4000:4000"
+      - "4001:4001"
+    volumes:
+      - ../data:/app/data
+    environment:
+      - NODE_ENV=production
+      - PORT=4000
+      - WS_PORT=4001
+    restart: unless-stopped
+
+  bis-client:
+    image: nginx:alpine
+    ports:
+      - "3000:80"
+    volumes:
+      - ../client/dist:/usr/share/nginx/html
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf
+    depends_on:
+      - bis-server
+    restart: unless-stopped

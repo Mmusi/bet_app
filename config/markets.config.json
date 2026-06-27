@@ -1,0 +1,28 @@
+{
+  "football": {
+    "enabled_markets": [
+      "Over 0.5 HT", "Over 1.5 FT", "Over 2.5 FT",
+      "Under 0.5 HT", "Under 1.5 FT", "Under 2.5 FT", "Under 3.5 FT", "Under 4.5 FT",
+      "1X2", "DNB Home", "DNB Away",
+      "BTTS Yes", "BTTS No"
+    ],
+    "min_odds": 1.40,
+    "max_odds": 8.00
+  },
+  "darts": {
+    "enabled_markets": ["Match Winner", "Handicap", "Dominance Play"],
+    "min_odds": 1.50,
+    "max_odds": 5.00,
+    "liquidity_threshold": 2000
+  },
+  "basketball": {
+    "enabled_markets": [
+      "Over Total", "Under Total",
+      "1H Over", "1H Under",
+      "Spread Home", "Spread Away",
+      "Moneyline Home", "Moneyline Away"
+    ],
+    "min_odds": 1.80,
+    "max_odds": 2.20
+  }
+}
